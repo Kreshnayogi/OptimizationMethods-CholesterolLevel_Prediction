@@ -24,13 +24,13 @@ Evaluated from the same initial random weights (**Initial Train SSE: `57,660,007
 | **Final Training SSE** | 1,847,642.83 | **1,631,574.87** (-11.7%) |
 | **Holdout Test MSE** (`n=598`) | 1,248.56 | **1,123.23** (-10.0%) |
 | **Holdout Test R²** | 0.066 | **0.160** |
-| **Per-Iteration Complexity** | `O(mp)` | `O(mp + p³)` |
+| **Per-Iteration Complexity** | `O(mp)` | `O(mp² + p³)` |
 
 | Newton's Method (Convergence & Test Fit) | Standard Gradient Descent (Convergence & Test Fit) |
 | :---: | :---: |
 | ![Newton's Method Results](assets/newton_method_results.png) | ![Gradient Descent Results](assets/gradient_descent_results.png) |
 
-**Key takeaway:** Because linear regression SSE is strictly quadratic, Newton's Method jumps straight to the exact global minimum in one step—and with only 8 features, the `O(p³)` Hessian pseudo-inversion is negligible. Across standardized weights, **Triglycerides** (`+10.88`), **SGOT** (`+6.50`), and **Sugar** (`+4.78`) were the strongest positive predictors. The modest test R² (`0.160`) reflects the natural limit of a linear model on routine check-up markers without lipid sub-fractions (e.g., LDL/HDL) or lifestyle features.
+**Key takeaway:** Because linear regression SSE is strictly quadratic, Newton's Method jumps straight to the exact global minimum in one step—and with only 8 features, the `O(p³)` Hessian pseudo-inversion is negligible. Across Newton's standardized weights, **Triglycerides** (`+10.88`), **SGOT** (`+6.50`), and **Sugar** (`+4.78`) were the strongest positive predictors. The modest test R² (`0.160`) reflects the natural limit of a linear model on routine check-up markers without lipid sub-fractions (e.g., LDL/HDL) or lifestyle features.
 
 ## Tech Stack
 
