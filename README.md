@@ -47,4 +47,4 @@ pip install numpy pandas matplotlib seaborn scikit-learn
 
 ---
 
-**Team:** Lashka Vimala Zaid, Kreshnayogi Dava Berliansyach (Universitas Gadjah Mada)
+**Team:** Kreshnayogi Dava Berliansyach, Lashka Vimala Zaid (Universitas Gadjah Mada)
