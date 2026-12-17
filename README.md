@@ -1,6 +1,6 @@
 # Cholesterol Level Prediction: Optimization Methods Benchmark
 
-A from-scratch numerical optimization benchmark comparing **First-Order Gradient Descent** against **Second-Order Newton's Method** for multivariate linear regression on real-world occupational Medical Check-Up (MCU) records from **PT Pupuk Sriwijaya** (2024 cohort, **1,993** cleaned records). Minimizing Sum of Squared Errors (SSE) from the same random initialization, Newton's Method reaches the global optimum in **1 iteration** (**1,631,574.87** train SSE / **1,123.23** test MSE), whereas fixed-step Gradient Descent (`α = 1e-6`) still trails after **1,000 iterations** (**1,847,642.83** train SSE / **1,248.56** test MSE).
+A numerical optimization benchmark comparing **First-Order Gradient Descent** against **Second-Order Newton's Method** for multivariate linear regression on real-world occupational Medical Check-Up (MCU) records from **PT Pupuk Sriwijaya** (2024 cohort, **1,993** cleaned records). Minimizing Sum of Squared Errors (SSE) from the same random initialization, Newton's Method reaches the global optimum in **1 iteration** (**1,631,574.87** train SSE / **1,123.23** test MSE), whereas fixed-step Gradient Descent (`α = 1e-6`) still trails after **1,000 iterations** (**1,847,642.83** train SSE / **1,248.56** test MSE).
 
 ## Convergence & Feature Analysis
 
